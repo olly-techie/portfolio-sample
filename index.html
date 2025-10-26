@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Olly — builder, dev & creator. Futuristic portfolio showcasing projects and skills.">
+    <title>Dev Olly</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <main>
+        <!-- ===== HERO SECTION ===== -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Olayiwola Abdullah (Olly) — a developer & problem solver.</h1>
+                    <p class="hero-subtitle">Crafting futuristic digital experiences with AI, design systems, and cutting-edge web technologies. Let's build something extraordinary together.</p>
+                    <div class="hero-ctas">
+                      
+                      
+                      
+                        <a href="mailto:ollyphel@gmail.com?subject=Let's%20Collaborate" class="btn btn-primary">Let's collaborate</a>
+                        <button class="btn btn-secondary" onclick="smoothScroll('projects')">View projects</button>
+                    </div>
+                </div>
+                <div class="hero-avatar">
+                    <div class="avatar-glow"></div>
+                    <svg class="avatar-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="avatarGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#8B0000;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#0066FF;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#00AA00;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="60" cy="60" r="55" fill="url(#avatarGradient)" opacity="0.2"/>
+                        <circle cx="60" cy="60" r="50" fill="none" stroke="url(#avatarGradient)" stroke-width="2"/>
+                        <text x="60" y="75" font-size="48" font-weight="bold" text-anchor="middle" fill="url(#avatarGradient)">O</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT SECTION ===== -->
+        <section id="about" class="about">
+            <h2>About</h2>
+            <p>I'm a full-stack developer and designer passionate about creating seamless, accessible digital experiences. With expertise in modern web technologies and AI integrations, I transform ideas into elegant, performant solutions. When I'm not coding, you'll find me exploring new design trends or contributing to open-source projects.</p>
+        </section>
+
+        <!-- ===== SKILLS SECTION ===== -->
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-chip">HTML</div>
+                <div class="skill-chip">CSS</div>
+                <div class="skill-chip">JavaScript</div>
+                <div class="skill-chip">React</div>
+                <div class="skill-chip">Next.js</div>
+                <div class="skill-chip">Tailwind CSS</div>
+                <div class="skill-chip">TypeScript</div>
+                <div class="skill-chip">AI Integrations</div>
+                <div class="skill-chip">Design Systems</div>
+                <div class="skill-chip">Accessibility</div>
+                <div class="skill-chip">Web Performance</div>
+                <div class="skill-chip">UI/UX Design</div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS SECTION ===== -->
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-spark-container"></div>
+                    <div class="project-content">
+                        <h3>AI Design System</h3>
+                        <p>A comprehensive design system with AI-powered component generation and accessibility-first approach.</p>
+                        <button class="project-link" onclick="showProjectModal('AI Design System')">View case study →</button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-spark-container"></div>
+                    <div class="project-content">
+                        <h3>Real-time Analytics Dashboard</h3>
+                        <p>Interactive dashboard with live data visualization, built with React and WebSocket integration.</p>
+                        <button class="project-link" onclick="showProjectModal('Real-time Analytics Dashboard')">View case study →</button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-spark-container"></div>
+                    <div class="project-content">
+                        <h3>E-commerce Platform</h3>
+                        <p>Full-stack e-commerce solution with payment integration, inventory management, and admin dashboard.</p>
+                        <button class="project-link" onclick="showProjectModal('E-commerce Platform')">View case study →</button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-spark-container"></div>
+                    <div class="project-content">
+                        <h3>Content Management System</h3>
+                        <p>Headless CMS with real-time collaboration features and advanced content scheduling capabilities.</p>
+                        <button class="project-link" onclick="showProjectModal('Content Management System')">View case study →</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="contact">
+            <h2>Let's Connect</h2>
+            <p>Have a project in mind? I'd love to hear about it. Reach out and let's create something amazing together.</p>
+            <div class="contact-ctas">
+                <a href="mailto:ollyphel@gmail.com?subject=Project%20Inquiry" class="btn btn-primary">Send me an email</a>
+                <a href="#" class="btn btn-secondary" onclick="downloadResume(event)">Download resume</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== BOTTOM NAVBAR ===== -->
+    <nav class="bottom-navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar-content">
+            <button class="nav-item" onclick="smoothScroll('about')" aria-label="About section">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+            </button>
+            <button class="nav-item" onclick="smoothScroll('projects')" aria-label="Projects section">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+            </button>
+            <button class="nav-item" onclick="smoothScroll('contact')" aria-label="Contact section">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+            </button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== AI ASSISTANT ===== --><
+<!---    <div class="ai-assistant" id="aiAssistant">
+         <button class="ai-orb" id="aiOrb" aria-label="Open AI assistant" aria-expanded="false">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="16" cy="16" r="14" fill="currentColor" opacity="0.1" stroke="currentColor" stroke-width="2"/>
+                <circle cx="16" cy="16" r="8" fill="currentColor"/>
+                <circle cx="16" cy="16" r="4" fill="white" opacity="0.8"/>
+            </svg>
+        </button>
+        <div class="ai-window" id="aiWindow" hidden>
+            <div class="ai-header">
+                <h3>Olly — AI Guide</h3>
+                <button class="ai-close" onclick="closeAssistant()" aria-label="Close assistant">×</button>
+            </div>
+            <div class="ai-messages" id="aiMessages"></div>
+            <div class="ai-buttons" id="aiButtons">
+                <button class="ai-btn" onclick="handleAssistantAction('bio')">Who is Olly?</button>
+                <button class="ai-btn" onclick="handleAssistantAction('projects')">Show me projects</button>
+                <button class="ai-btn" onclick="handleAssistantAction('ollyverse')">What is OLLYVERSE?</button>
+                <button class="ai-btn" onclick="handleAssistantAction('contact')">Contact Olly</button>
+                <button class="ai-btn" onclick="handleAssistantAction('funfact')">Random fun fact</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PROJECT MODAL ===== -->
+<!---  <div class="modal" id="projectModal" hidden>
+         <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()" aria-label="Close modal">×</button>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            <p class="modal-footer">This is a case study placeholder. Click the project card to learn more about the implementation details, challenges, and results.</p>
+        </div>
+    </div>--->
+
+    <script src="script.js"></script>
+</body>
+</html>
